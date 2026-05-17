@@ -1,4 +1,4 @@
-# ¡Hola! Soy Juan Carlos Campos 🚀
+# ¡Hola! Soy Juan Carlos Campos Hernández 🚀
 
 Estudiante de Ingeniería en Informática en la UPIICSA (IPN), cursando actualmente el 6.° semestre. Me apasiona el desarrollo de aplicaciones robustas, el diseño de bases de datos relacionales y la infraestructura de redes y ciberseguridad.
 
