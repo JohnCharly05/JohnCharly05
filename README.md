@@ -1,16 +1,27 @@
-## Hi there 👋
+# ¡Hola! Soy Juan Carlos Campos 🚀
 
-<!--
-**JohnCharly05/JohnCharly05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de Ingeniería en Informática en la UPIICSA (IPN), cursando actualmente el 6.° semestre. Me apasiona el desarrollo de aplicaciones robustas, el diseño de bases de datos relacionales y la infraestructura de redes y ciberseguridad.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tecnologías y Herramientas
+
+* **Lenguajes de Programación:** Java SE (Swing, Multi-threading)
+* **Bases de Datos:** MySQL (Conectividad JDBC, Modelado Relacional)
+* **Redes e Infraestructura:** Configuración de routers/switches Cisco, Enrutamiento OSPF, Subneteo VLSM, Cisco Packet Tracer
+* **Sistemas Operativos:** Windows, Linux (Kali Linux en entornos dual-boot)
+* **Entornos de Desarrollo:** NetBeans IDE, Git/GitHub
+
+---
+
+### 📂 Proyectos Destacados
+
+#### 🏫 Sistema de Gestión de Biblioteca
+* **Descripción:** Aplicación de escritorio robusta con arquitectura cliente-servidor para la administración de usuarios, préstamos y catálogos de libros.
+* **Tecnologías:** Java (Swing), Base de datos MySQL, programación multihilo para peticiones simultáneas.
+
+---
+
+### 💼 Conectemos
+* [Mi Perfil de LinkedIn](https://www.linkedin.com/in/campos-hernández-juan-carlos-95b242408)
+* **Ubicación:** Ciudad de México, México 🇲🇽
