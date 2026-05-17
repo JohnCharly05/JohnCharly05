@@ -6,10 +6,10 @@ Estudiante de Ingeniería en Informática en la UPIICSA (IPN), cursando actualme
 
 ### 🛠️ Tecnologías y Herramientas
 
-* **Lenguajes de Programación:** Java SE (Swing, Multi-threading)
+* **Lenguajes de Programación:** Java SE (Swing, Multi-threading), C++ (VS Code)
 * **Bases de Datos:** MySQL (Conectividad JDBC, Modelado Relacional)
-* **Redes e Infraestructura:** Configuración de routers/switches Cisco, Enrutamiento OSPF, Subneteo VLSM, Cisco Packet Tracer
-* **Sistemas Operativos:** Windows, Linux (Kali Linux en entornos dual-boot)
+* **Redes e Infraestructura:** Configuración de routers/switches Cisco, Enrutamiento OSPF, Cisco Packet Tracer
+* **Sistemas Operativos:** Windows
 * **Entornos de Desarrollo:** NetBeans IDE, Git/GitHub
 
 ---
